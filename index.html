@@ -307,6 +307,14 @@
   .ad-rect-wrap{display:flex;justify-content:center}
   .ad-rect{width:min(560px,100%);min-height:250px;padding:30px 22px}
   .ad-rect .ad-main{font-size:clamp(2.4rem,6vw,3.4rem)}
+  .ad-halfpage{width:100%;min-height:400px;padding:36px 24px}
+  .ad-halfpage .ad-main{font-size:clamp(2.6rem,6vw,3.8rem)}
+  .ad-halfpage .ad-sub{font-size:1.02rem}
+  .doors-ad{grid-column:2;align-self:start}
+  @media (max-width:920px){
+    .doors-ad{grid-column:auto}
+    .ad-halfpage{min-height:300px}
+  }
   @media (max-width:560px){
     .ad-size{display:none}
     .ad-billboard{min-height:180px}
@@ -951,6 +959,17 @@
           <p class="form-msg" id="sponsorMsg" role="status"></p>
         </form>
       </article>
+
+      <div class="doors-ad" role="complementary" aria-label="Advertisement space available — half page beside the sponsor form">
+        <a class="ad-banner ad-halfpage" href="mailto:canalesmusicmanagementgroup@gmail.com?subject=Sponsor%20inquiry%20—%20Half%20Page%20ad%20space%20on%20RockRadio993" aria-label="Advertise here — half page banner space available beside the sponsor form. Email Canales Music Management Group about this spot">
+          <span class="ad-tag">Ad</span>
+          <span class="ad-size">Half Page · 300 × 600</span>
+          <span class="ad-kicker">New sponsor space</span>
+          <span class="ad-main">Advertise Here</span>
+          <span class="ad-sub">This box sits <b>right beside the sponsor door</b> — in front of every business that lands on this page to talk airtime. Yours could be the name they see while they decide. <b>Ask for the updated rate card.</b></span>
+          <span class="ad-cta">Email about this spot →</span>
+        </a>
+      </div>
     </div>
 
     <article class="door team" aria-labelledby="team-h">
