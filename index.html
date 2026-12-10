@@ -250,6 +250,56 @@
   .cta-band .btn{margin-left:auto;background:#fff;color:var(--red-deep)}
   .cta-band .btn:hover{background:var(--panel-2)}
 
+  /* ---------- advertise here banners ---------- */
+  .ad-slot{padding:30px 0 6px}
+  .wrap.ad-slot{padding:30px 20px 6px}
+  .ad-slot.tight{padding-top:22px}
+  .ad-banner{
+    position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+    text-decoration:none;color:var(--ink);
+    background:
+      repeating-linear-gradient(-45deg, color-mix(in srgb, var(--gold) 4%, transparent) 0 14px, transparent 14px 28px),
+      var(--panel);
+    border:2px dashed color-mix(in srgb, var(--gold) 55%, transparent);
+    border-radius:14px;padding:22px 20px;overflow:hidden;
+  }
+  .ad-banner:hover{border-color:var(--gold);background-color:var(--panel-2)}
+  .ad-banner:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  .ad-tag{
+    position:absolute;top:10px;left:12px;
+    font-family:"Barlow Condensed",sans-serif;font-weight:700;letter-spacing:.18em;font-size:.68rem;
+    color:var(--ink-faint);text-transform:uppercase;border:1px solid var(--line-soft);border-radius:4px;padding:3px 7px;line-height:1;
+    background:var(--bg);
+  }
+  .ad-size{
+    position:absolute;top:10px;right:12px;
+    font-family:"Barlow Condensed",sans-serif;font-weight:600;letter-spacing:.14em;font-size:.68rem;
+    color:var(--ink-faint);text-transform:uppercase;line-height:1;padding:4px 0;
+  }
+  .ad-kicker{font-family:"Barlow Condensed",sans-serif;font-weight:700;letter-spacing:.22em;font-size:.82rem;color:var(--red);text-transform:uppercase;margin-top:10px}
+  .ad-main{font-family:"Bebas Neue",sans-serif;font-weight:400;letter-spacing:.06em;line-height:.95;color:var(--gold);margin:6px 0 6px}
+  .ad-sub{margin:0;color:var(--ink-dim);font-size:.98rem;max-width:38rem;line-height:1.45}
+  .ad-sub b{color:var(--ink)}
+  .ad-cta{
+    margin-top:12px;display:inline-flex;align-items:center;gap:8px;
+    font-family:"Barlow Condensed",sans-serif;font-weight:700;letter-spacing:.14em;font-size:.95rem;text-transform:uppercase;
+    color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:40px;background:var(--bg);
+  }
+  .ad-banner:hover .ad-cta{border-color:var(--gold);color:var(--gold-soft)}
+  .ad-leaderboard{min-height:118px}
+  .ad-leaderboard .ad-main{font-size:clamp(2.1rem,5vw,3rem)}
+  .ad-billboard{min-height:210px;padding:34px 22px}
+  .ad-billboard .ad-main{font-size:clamp(2.9rem,7vw,4.6rem)}
+  .ad-billboard .ad-sub{font-size:1.05rem}
+  .ad-rect-wrap{display:flex;justify-content:center}
+  .ad-rect{width:min(560px,100%);min-height:250px;padding:30px 22px}
+  .ad-rect .ad-main{font-size:clamp(2.4rem,6vw,3.4rem)}
+  @media (max-width:560px){
+    .ad-size{display:none}
+    .ad-billboard{min-height:180px}
+    .ad-rect{min-height:210px}
+  }
+
   /* ---------- gallery ---------- */
   .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
   .g-item{
@@ -406,6 +456,17 @@
     </div>
   </div>
 
+  <div class="wrap ad-slot" role="complementary" aria-label="Advertisement space available — leaderboard">
+    <a class="ad-banner ad-leaderboard" href="#doors" data-goto="doors" aria-label="Advertise here — leaderboard banner space available. Go to the sponsors page to advertise with RockRadio993">
+      <span class="ad-tag">Ad</span>
+      <span class="ad-size">Leaderboard · 728 × 90</span>
+      <span class="ad-kicker">Your business here</span>
+      <span class="ad-main">Advertise Here</span>
+      <span class="ad-sub">Reach RockRadio993 listeners <b>around the clock</b> — live flagship hours, rotation, replays and overnight.</span>
+      <span class="ad-cta">Become a sponsor →</span>
+    </a>
+  </div>
+
   <section class="block wrap" id="listen" aria-labelledby="listen-h">
     <div class="sec-head">
       <h2 id="listen-h">Listen — RockRadio993</h2>
@@ -495,6 +556,17 @@
     <p class="fineprint">Highlighted block follows Eastern Time right now, so you can see where the station day sits.</p>
   </section>
 
+  <div class="wrap ad-slot" role="complementary" aria-label="Advertisement space available — billboard">
+    <a class="ad-banner ad-billboard" href="#doors" data-goto="doors" aria-label="Advertise here — billboard banner space available. Go to the sponsors page to advertise with RockRadio993">
+      <span class="ad-tag">Ad</span>
+      <span class="ad-size">Billboard · 970 × 250</span>
+      <span class="ad-kicker">Sponsors are partners</span>
+      <span class="ad-main">Advertise Here</span>
+      <span class="ad-sub">This premium spot is <b>reserved for a launch sponsor</b>. Robbie and his team voice and produce your spot — with proof-of-play reports, not promises.</span>
+      <span class="ad-cta">Ask about sponsoring →</span>
+    </a>
+  </div>
+
   <section class="block wrap" aria-labelledby="pillars-h">
     <div class="sec-head">
       <h2 id="pillars-h">What this station is for</h2>
@@ -581,6 +653,19 @@
       </figure>
     </div>
   </section>
+
+  <div class="wrap ad-slot" role="complementary" aria-label="Advertisement space available — rectangle">
+    <div class="ad-rect-wrap">
+      <a class="ad-banner ad-rect" href="#doors" data-goto="doors" aria-label="Advertise here — rectangle banner space available. Go to the sponsors page to advertise with RockRadio993">
+        <span class="ad-tag">Ad</span>
+        <span class="ad-size">Rectangle · 300 × 250</span>
+        <span class="ad-kicker">Support the music</span>
+        <span class="ad-main">Advertise Here</span>
+        <span class="ad-sub">Put your name beside the bands on the verge — <b>curated sponsors only</b>, never stacked deep.</span>
+        <span class="ad-cta">See sponsor options →</span>
+      </a>
+    </div>
+  </div>
 
   <section class="block wrap" aria-labelledby="host-h">
     <div class="sec-head">
@@ -777,6 +862,17 @@
       <div class="step"><div class="n">Step 1</div><h3>You reach out</h3><p>Bands send a track; sponsors send a note. Both land with Canales Music Management Group.</p></div>
       <div class="step"><div class="n">Step 2</div><h3>Robbie listens</h3><p>Every submission gets heard by the host himself — the same ears that picked records for the Temple of Rock.</p></div>
       <div class="step"><div class="n">Step 3</div><h3>You're on the air</h3><p>Bands enter rotation and may get the interview call; sponsors hear their spot — produced by Robbie and his team — with proof it played.</p></div>
+    </div>
+
+    <div class="ad-slot tight" role="complementary" aria-label="Advertisement space available — leaderboard on sponsors page" style="padding-left:0;padding-right:0">
+      <a class="ad-banner ad-leaderboard" href="mailto:canalesmusicmanagementgroup@gmail.com?subject=Sponsor%20inquiry%20—%20Advertise%20Here%20banner%20on%20RockRadio993" aria-label="Advertise here — email Canales Music Management Group about this banner space">
+        <span class="ad-tag">Ad</span>
+        <span class="ad-size">Leaderboard · 728 × 90</span>
+        <span class="ad-kicker">This space is available</span>
+        <span class="ad-main">Advertise Here</span>
+        <span class="ad-sub">Your banner could be running on this page and across the station site at launch. <b>Ask for the current rate card.</b></span>
+        <span class="ad-cta">Email about this spot →</span>
+      </a>
     </div>
   </section>
 </main>
